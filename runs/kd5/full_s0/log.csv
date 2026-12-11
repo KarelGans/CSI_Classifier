@@ -1,0 +1,1 @@
+epoch,lr,loss,val_f1,test_f1,val_f1_raw,test_f1_raw,test_jumping,test_running,test_seated,test_walking,test_waving,val_running,sec,val_f1_swa,test_f1_swa,test_auc_rw,test_auc_rw_raw

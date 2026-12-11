@@ -1,0 +1,21 @@
+fold 0: train 8065  val 1360  test 2619
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+params 14,953,205
+/home/user1/CSI_Classifier/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[envmix 0 s0] ep  1 loss 1.4811 | VAL F1 0.6067 (raw 0.4246) | TEST F1 0.5949 (raw 0.5586) | test per-class jump 0.594 runn 0.048 seat 0.943 walk 0.779 wavi 0.610 | 41+13s
+[envmix 0 s0] ep  2 loss 1.1499 | VAL F1 0.7020 (raw 0.6006) | TEST F1 0.6327 (raw 0.5252) | test per-class jump 0.628 runn 0.072 seat 0.947 walk 0.806 wavi 0.710 | 23+7s
+[envmix 0 s0] ep  3 loss 1.2025 | VAL F1 0.7582 (raw 0.6568) | TEST F1 0.6683 (raw 0.6121) | test per-class jump 0.675 runn 0.140 seat 0.953 walk 0.826 wavi 0.747 | 22+8s
+[envmix 0 s0] ep  4 loss 1.1596 | VAL F1 0.8021 (raw 0.7272) | TEST F1 0.6949 (raw 0.6202) | test per-class jump 0.678 runn 0.318 seat 0.957 walk 0.827 wavi 0.695 | 23+7s
+[envmix 0 s0] ep  5 loss 1.1007 | VAL F1 0.8123 (raw 0.7611) | TEST F1 0.6863 (raw 0.6764) | test per-class jump 0.679 runn 0.317 seat 0.950 walk 0.812 wavi 0.674 | 16+5s
+[envmix 0 s0] ep  6 loss 1.0420 | VAL F1 0.8127 (raw 0.7573) | TEST F1 0.6698 (raw 0.6407) | test per-class jump 0.639 runn 0.270 seat 0.930 walk 0.824 wavi 0.688 | 19+7s
+[envmix 0 s0] ep  7 loss 0.9506 | VAL F1 0.8004 (raw 0.7933) | TEST F1 0.6893 (raw 0.6624) | test per-class jump 0.659 runn 0.338 seat 0.941 walk 0.831 wavi 0.678 | 21+8s
+[envmix 0 s0] ep  8 loss 0.9949 | VAL F1 0.8045 (raw 0.6095) | TEST F1 0.7030 (raw 0.5809) | test per-class jump 0.690 runn 0.350 seat 0.944 walk 0.839 wavi 0.693 | 23+8s
+[envmix 0 s0] ep  9 loss 0.9970 | VAL F1 0.8060 (raw 0.8163) | TEST F1 0.6952 (raw 0.6696) | test per-class jump 0.696 runn 0.351 seat 0.931 walk 0.840 wavi 0.658 | 22+7s
+[envmix 0 s0] ep 10 loss 0.9619 | VAL F1 0.8190 (raw 0.7839) | TEST F1 0.7019 (raw 0.6884) | test per-class jump 0.704 runn 0.357 seat 0.946 walk 0.851 wavi 0.652 | 23+8s
+[envmix 0 s0] ep 11 loss 1.0632 | VAL F1 0.8266 (raw 0.8405) | TEST F1 0.7100 (raw 0.7348) | test per-class jump 0.715 runn 0.378 seat 0.950 walk 0.859 wavi 0.648 | 21+6s
+[envmix 0 s0] ep 12 loss 0.9573 | VAL F1 0.8177 (raw 0.8503) | TEST F1 0.7145 (raw 0.6740) | test per-class jump 0.747 runn 0.371 seat 0.950 walk 0.854 wavi 0.650 | 20+7s
+[envmix 0 s0] ep 13 loss 0.9980 | VAL F1 0.8233 (raw 0.7482) | TEST F1 0.7090 (raw 0.6290) | test per-class jump 0.757 runn 0.358 seat 0.943 walk 0.856 wavi 0.632 | 20+6s
+[envmix 0 s0] ep 14 loss 0.7628 | VAL F1 0.8262 (raw 0.8074) | TEST F1 0.7100 (raw 0.6872) | test per-class jump 0.757 runn 0.350 seat 0.936 walk 0.863 wavi 0.644 | 21+8s
+/home/user1/miniconda3/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-2044784-k4ku6cy2'}
+  warnings.warn(

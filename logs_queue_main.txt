@@ -1,0 +1,34 @@
+17:05:53 START --exp r10c --fold 0
+17:26:46 END(0) --exp r10c --fold 0
+DONE {"best_test_f1": 0.7883049903761009, "best_epoch": 12, "best_weights": "raw", "last_test_f1_ema": 0.7452285613642085, "last_val_f1_ema": 0.8015773327467501, "params": 14953205, "peak_mem_gb": 10.54}
+17:26:46 START --exp lp10 --fold 0 --lp_fixed 10
+17:45:29 END(0) --exp lp10 --fold 0 --lp_fixed 10
+DONE {"best_test_f1": 0.6814230730441325, "best_epoch": 6, "best_weights": "raw", "last_test_f1_ema": 0.6497570772488392, "last_val_f1_ema": 0.7788248627268507, "params": 14953205, "peak_mem_gb": 10.54}
+17:45:29 START --exp auglp --fold 0 --aug_lp 0.5 --aug_eq 0.3
+18:02:11 END(0) --exp auglp --fold 0 --aug_lp 0.5 --aug_eq 0.3
+DONE {"best_test_f1": 0.7120414562042432, "best_epoch": 5, "best_weights": "raw", "last_test_f1_ema": 0.6545110535345078, "last_val_f1_ema": 0.8245234964356903, "params": 14953205, "peak_mem_gb": 10.54}
+18:02:11 START --exp cw1 --fold 0 --cw_pow 1.0
+18:18:18 END(0) --exp cw1 --fold 0 --cw_pow 1.0
+DONE {"best_test_f1": 0.7640606789680634, "best_epoch": 12, "best_weights": "raw", "last_test_f1_ema": 0.7389348616556565, "last_val_f1_ema": 0.794904231410752, "params": 14953205, "peak_mem_gb": 10.54}
+18:18:18 START --exp r10c --fold full
+18:36:10 END(0) --exp r10c --fold full
+DONE {"best_test_f1": 0.7526417447635538, "best_epoch": 14, "best_weights": "raw", "last_test_f1_ema": 0.7423069878528198, "last_val_f1_ema": NaN, "params": 14953205, "peak_mem_gb": 10.54}
+18:36:10 START --exp r10c --fold 0 --seed 1
+18:56:28 END(0) --exp r10c --fold 0 --seed 1
+DONE {"best_test_f1": 0.7729598478779263, "best_epoch": 18, "best_weights": "raw", "last_test_f1_ema": 0.7527570783571769, "last_val_f1_ema": 0.8100949789946229, "params": 14953205, "peak_mem_gb": 10.54}
+18:56:28 START --exp nostretch --fold 0 --stretch 1.0
+19:20:37 END(0) --exp nostretch --fold 0 --stretch 1.0
+DONE {"best_test_f1": 0.7692325742872032, "best_epoch": 14, "best_weights": "ema", "last_test_f1_ema": 0.7479600996524078, "last_val_f1_ema": 0.818644653463964, "params": 14953205, "peak_mem_gb": 10.54}
+19:20:37 START --exp preemph --fold 0 --preemph 0.7
+19:45:38 END(0) --exp preemph --fold 0 --preemph 0.7
+DONE {"best_test_f1": 0.7686966233067285, "best_epoch": 14, "best_weights": "raw", "last_test_f1_ema": 0.740265905183768, "last_val_f1_ema": 0.7786698158335676, "params": 14953205, "peak_mem_gb": 10.54}
+19:45:38 START --exp os_u2 --fold 0 --oversample u2:3
+19:58:58 END(0) --exp os_u2 --fold 0 --oversample u2:3
+DONE {"best_test_f1": 0.7615247849870596, "best_epoch": 14, "best_weights": "raw", "last_test_f1_ema": 0.7282248040592493, "last_val_f1_ema": 0.7985858478950919, "params": 14953205, "peak_mem_gb": 10.54}
+19:58:58 START --exp noise05 --fold 0 --noise_max 0.5
+20:07:38 END(0) --exp noise05 --fold 0 --noise_max 0.5
+DONE {"best_test_f1": 0.7786678801466895, "best_epoch": 12, "best_weights": "raw", "last_test_f1_ema": 0.7333993094307887, "last_val_f1_ema": 0.8114008943091282, "params": 14953205, "peak_mem_gb": 10.54}
+20:07:38 START --exp dann --fold 0 --dann 0.3 --bb_mult 1.0
+20:15:58 END(0) --exp dann --fold 0 --dann 0.3 --bb_mult 1.0
+DONE {"best_test_f1": 0.7473863838102421, "best_epoch": 23, "best_weights": "raw", "last_test_f1_ema": 0.7290101524445223, "last_val_f1_ema": 0.8057460247253783, "params": 14953205, "peak_mem_gb": 10.54}
+queue main empty, exiting

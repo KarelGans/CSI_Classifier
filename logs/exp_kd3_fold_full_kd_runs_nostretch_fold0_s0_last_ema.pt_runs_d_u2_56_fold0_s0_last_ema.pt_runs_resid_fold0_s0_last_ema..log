@@ -1,0 +1,38 @@
+fold full: train 9425  val 0  test 2619
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+teacher runs/nostretch/fold0_s0/last_ema.pt
+teacher runs/d_u2_56/fold0_s0/last_ema.pt
+teacher runs/resid/fold0_s0/last_ema.pt
+params 14,953,205
+/home/user1/CSI_Classifier/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[kd3 full s0] ep  1 loss 1.2454 | VAL F1 nan (raw nan) | TEST F1 0.6155 (raw 0.6420) | test per-class jump 0.654 runn 0.072 seat 0.949 walk 0.800 wavi 0.603 | 48+9s
+[kd3 full s0] ep  2 loss 0.9190 | VAL F1 nan (raw nan) | TEST F1 0.7077 (raw 0.6999) | test per-class jump 0.703 runn 0.330 seat 0.970 walk 0.800 wavi 0.736 | 32+4s
+[kd3 full s0] ep  3 loss 0.7213 | VAL F1 nan (raw nan) | TEST F1 0.7309 (raw 0.7205) | test per-class jump 0.738 runn 0.348 seat 0.964 walk 0.823 wavi 0.782 | 29+4s
+[kd3 full s0] ep  4 loss 0.6754 | VAL F1 nan (raw nan) | TEST F1 0.7351 (raw 0.7219) | test per-class jump 0.751 runn 0.369 seat 0.959 walk 0.824 wavi 0.772 | 29+4s
+[kd3 full s0] ep  5 loss 0.6175 | VAL F1 nan (raw nan) | TEST F1 0.7414 (raw 0.6792) | test per-class jump 0.720 runn 0.411 seat 0.956 walk 0.839 wavi 0.781 | 32+5s
+[kd3 full s0] ep  6 loss 0.6505 | VAL F1 nan (raw nan) | TEST F1 0.7447 (raw 0.7114) | test per-class jump 0.735 runn 0.416 seat 0.959 walk 0.844 wavi 0.769 | 29+4s
+[kd3 full s0] ep  7 loss 0.6003 | VAL F1 nan (raw nan) | TEST F1 0.7410 (raw 0.6739) | test per-class jump 0.741 runn 0.412 seat 0.961 walk 0.844 wavi 0.747 | 32+4s
+[kd3 full s0] ep  8 loss 0.5946 | VAL F1 nan (raw nan) | TEST F1 0.7507 (raw 0.7090) | test per-class jump 0.748 runn 0.437 seat 0.952 walk 0.856 wavi 0.761 | 33+4s
+[kd3 full s0] ep  9 loss 0.4762 | VAL F1 nan (raw nan) | TEST F1 0.7654 (raw 0.7335) | test per-class jump 0.768 runn 0.478 seat 0.958 walk 0.864 wavi 0.759 | 29+4s
+[kd3 full s0] ep 10 loss 0.5662 | VAL F1 nan (raw nan) | TEST F1 0.7533 (raw 0.7399) | test per-class jump 0.768 runn 0.448 seat 0.959 walk 0.860 wavi 0.731 | 32+4s
+[kd3 full s0] ep 11 loss 0.5524 | VAL F1 nan (raw nan) | TEST F1 0.7585 (raw 0.7621) | test per-class jump 0.781 runn 0.452 seat 0.964 walk 0.864 wavi 0.732 | 32+4s
+[kd3 full s0] ep 12 loss 0.5000 | VAL F1 nan (raw nan) | TEST F1 0.7544 (raw 0.6910) | test per-class jump 0.783 runn 0.455 seat 0.952 walk 0.865 wavi 0.717 | 29+4s
+[kd3 full s0] ep 13 loss 0.4702 | VAL F1 nan (raw nan) | TEST F1 0.7574 (raw 0.7708) | test per-class jump 0.792 runn 0.451 seat 0.956 walk 0.867 wavi 0.720 | 32+4s
+[kd3 full s0] ep 14 loss 0.4297 | VAL F1 nan (raw nan) | TEST F1 0.7592 (raw 0.7535) | test per-class jump 0.800 runn 0.441 seat 0.961 walk 0.869 wavi 0.725 | 31+4s
+[kd3 full s0] ep 15 loss 0.4346 | VAL F1 nan (raw nan) | TEST F1 0.7619 (raw 0.7570) | test per-class jump 0.800 runn 0.436 seat 0.965 walk 0.871 wavi 0.737 | 31+4s
+[kd3 full s0] ep 16 loss 0.3874 | VAL F1 nan (raw nan) | TEST F1 0.7641 (raw 0.7677) | test per-class jump 0.798 runn 0.444 seat 0.964 walk 0.874 wavi 0.740 | 33+4s
+[kd3 full s0] ep 17 loss 0.3707 | VAL F1 nan (raw nan) | TEST F1 0.7571 (raw 0.7397) | test per-class jump 0.804 runn 0.433 seat 0.959 walk 0.872 wavi 0.717 | 32+4s
+[kd3 full s0] ep 18 loss 0.5056 | VAL F1 nan (raw nan) | TEST F1 0.7612 (raw 0.7722) | test per-class jump 0.799 runn 0.433 seat 0.962 walk 0.876 wavi 0.735 | 30+5s
+[kd3 full s0] ep 19 loss 0.4088 | VAL F1 nan (raw nan) | TEST F1 0.7625 (raw 0.7356) | test per-class jump 0.795 runn 0.439 seat 0.964 walk 0.878 wavi 0.737 | 33+5s
+[kd3 full s0] ep 20 loss 0.4204 | VAL F1 nan (raw nan) | TEST F1 0.7570 (raw 0.7553) | test per-class jump 0.796 runn 0.426 seat 0.961 walk 0.877 wavi 0.726 | 32+5s
+[kd3 full s0] ep 21 loss 0.3763 | VAL F1 nan (raw nan) | TEST F1 0.7555 (raw 0.7538) | test per-class jump 0.797 runn 0.412 seat 0.964 walk 0.877 wavi 0.728 | 32+4s
+[kd3 full s0] ep 22 loss 0.3862 | VAL F1 nan (raw nan) | TEST F1 0.7538 (raw 0.7598) | test per-class jump 0.800 runn 0.400 seat 0.965 walk 0.875 wavi 0.728 | 30+3s
+[kd3 full s0] ep 23 loss 0.4199 | VAL F1 nan (raw nan) | TEST F1 0.7573 (raw 0.7625) | test per-class jump 0.802 runn 0.403 seat 0.965 walk 0.876 wavi 0.741 | 30+3s
+[kd3 full s0] ep 24 loss 0.3372 | VAL F1 nan (raw nan) | TEST F1 0.7581 (raw 0.7559) | test per-class jump 0.795 runn 0.408 seat 0.964 walk 0.875 wavi 0.748 | 22+3s
+[kd3 full s0] ep 25 loss 0.3049 | VAL F1 nan (raw nan) | TEST F1 0.7568 (raw 0.7601) | test per-class jump 0.793 runn 0.407 seat 0.964 walk 0.874 wavi 0.747 | 25+4s
+[kd3 full s0] ep 26 loss 0.3793 | VAL F1 nan (raw nan) | TEST F1 0.7560 (raw 0.7532) | test per-class jump 0.797 runn 0.401 seat 0.964 walk 0.873 wavi 0.745 | 30+4s
+[kd3 full s0] ep 27 loss 0.4808 | VAL F1 nan (raw nan) | TEST F1 0.7564 (raw 0.7594) | test per-class jump 0.799 runn 0.400 seat 0.964 walk 0.874 wavi 0.745 | 32+4s
+[kd3 full s0] ep 28 loss 0.4798 | VAL F1 nan (raw nan) | TEST F1 0.7570 (raw 0.7589) | test per-class jump 0.798 runn 0.403 seat 0.964 walk 0.874 wavi 0.747 | 32+4s
+/home/user1/miniconda3/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-2474419-o1s9cl1k'}
+  warnings.warn(

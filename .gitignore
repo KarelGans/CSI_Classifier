@@ -1,0 +1,10 @@
+# environment and caches (recreate with env.sh + pip)
+.venv/
+.cache/
+__pycache__/
+# derived preprocessing cache (rebuild with: python code/preprocess.py)
+data/cache/
+# model checkpoints are ~60 MB each; keep only the one best_model_config.yaml points to
+runs/**/*.pt
+!runs/r10c/fold0_s0/best_test.pt
+runs/r10c/fold0_s0/best_model_config.with_test_notes.yaml

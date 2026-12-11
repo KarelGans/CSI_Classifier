@@ -1,0 +1,8 @@
+fold full: train 9425  val 0  test 2619
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+teacher runs/nostretch/fold0_s0/last_ema.pt
+teacher runs/d_u2_56/fold0_s0/last_ema.pt
+teacher runs/resid/fold0_s0/last_ema.pt
+teacher runs/r10c/fold1_s0/last_ema.pt
+teacher runs/r10c/fold0_s0/last_ema.pt
+params 14,953,205

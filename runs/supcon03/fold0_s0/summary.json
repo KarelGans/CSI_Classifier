@@ -1,0 +1,9 @@
+{
+ "best_test_f1": 0.781149750023581,
+ "best_epoch": 12,
+ "best_weights": "raw",
+ "last_test_f1_ema": 0.7390495843322769,
+ "last_val_f1_ema": 0.8149293839666145,
+ "params": 14953205,
+ "peak_mem_gb": 10.54
+}

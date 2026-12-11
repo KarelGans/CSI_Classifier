@@ -1,0 +1,32 @@
+12-11 00:54 END(1) --exp pcak8 --pca_k 8
+12-11 00:54 END(1) --exp effv2b3 --backbone tf_efficientnetv2_b3.in21k_ft_in1k
+12-11 01:23 STOPPED EARLY (clearly worse: test 0.68 at ep15) --exp pcak8 --pca_k 8
+12-11 01:23 END(-15) --exp pcak8 --pca_k 8
+12-11 01:23 STOPPED EARLY (raw 0.68 at ep20, EMA broken by BatchNorm buffers) --exp effv2b3
+12-11 01:23 END(-15) --exp effv2b3 --backbone tf_efficientnetv2_b3.in21k_ft_in1k
+12-11 01:33 END(0) --exp ep15 --epochs 15
+12-11 01:38 END(0) --exp supcon03 --supcon 0.3
+12-11 01:41 STOPPED EARLY (worse: test ~0.71 at ep10-15, running 0.30) --exp st16 --stretch 1.6; st20 removed
+12-11 01:41 END(-15) --exp st16 --stretch 1.6
+12-11 01:45 STOPPED EARLY (val up 0.82, test down 0.71 at ep14) --exp envmix --aug_env 0.5
+12-11 01:46 END(-15) --exp envmix --aug_env 0.5
+12-11 01:56 END(0) --exp r10c --fold 1
+12-11 01:57 STOPPED EARLY (test ~0.73 ep15-22, below baseline) --exp hp1 --hp_fixed 1.0
+12-11 01:57 END(-15) --exp hp1 --hp_fixed 1.0
+12-11 02:11 END(0) --exp nb15 --norm_band 1.5
+12-11 02:11 END(0) --exp d_u2_56 --drop_ud u2:56
+12-11 02:25 END(0) --exp r10c --fold 2
+12-11 02:28 END(0) --exp r10c --fold 3
+12-11 02:34 END(0) --exp femto_a --backbone convnext_femto.d1_in1k --init_seed 100 --seed 0
+12-11 02:35 END(0) --exp femto_d --backbone convnext_femto.d1_in1k --init_seed 100 --seed 0 --drop_ud u2:56
+removed from queue (low value after results): supcon1, femto_b, femto_c, swa5 (SWA moved into the seed runs)
+12-11 02:46 END(0) --exp pico_a --backbone convnext_pico.d1_in1k
+12-11 02:46 END(0) --exp pico_d --backbone convnext_pico.d1_in1k --drop_ud u2:56
+12-11 03:00 END(0) --exp r10c --fold 4
+12-11 03:02 END(0) --exp d_u2_56_walk --drop_ud u2:56:3
+12-11 03:14 END(0) --exp r10c --fold 5
+12-11 03:35 END(0) --exp dsub --norm dynamic_sub
+12-11 03:42 END(0) --exp kd3 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.5
+12-11 03:42 STOPPED EARLY (specialist run/walk test AUC 0.80-0.82 = same as 5-class models; combined 0.75) --exp binRW
+12-11 03:42 END(-15) --exp binRW --subset 1,3 --cw_pow 1.0 --main aux/main_r10c_s0_steady.npz
+12-11 03:58 END(0) --exp kd3w8 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8

@@ -1,0 +1,15 @@
+--exp kd4g2 --kd runs/kd3w8/fold0_s0/last_ema.pt,runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8
+--exp kd3w10 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 1.0
+--exp kd3w8t4 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8 --kd_t 4
+--exp kd3w8 --fold full --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8
+--exp kd3w8 --seed 1 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8
+--exp tilt --aug_tilt 0.5 --tilt_min 10 --tilt_max 30
+--exp nostretch --fold full --stretch 1
+--exp resid --fold full --aug_resid 0.5
+--exp bb01 --bb_mult 0.1
+--exp dp03 --drop_path 0.3
+--exp hgnetb2 --backbone hgnetv2_b2.ssld_stage2_ft_in1k
+--exp farm --seed 2 --swa_start 8 --tta 8
+--exp farm --seed 3 --swa_start 8 --tta 8
+--exp farm_ns --seed 1 --stretch 1 --swa_start 8 --tta 8
+--exp farm_ns --seed 2 --stretch 1 --swa_start 8 --tta 8

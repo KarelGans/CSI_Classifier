@@ -1,0 +1,116 @@
+# Full configuration of the selected model (run: runs/r10c/fold0_s0).
+# Contains settings only; no scores.
+#
+# Reproduce (from /home/user1/CSI_Classifier):
+#   source env.sh
+#   python code/preprocess.py                 # once: builds the preprocessed cache in data/cache/
+#   python code/train.py --exp r10c --fold 0 --seed 0 --init_seed 100
+# Keys marked [cli] are train.py command-line flags; all other values are fixed in the code.
+# Re-running gives a close but not bit-identical training curve (non-deterministic GPU kernels).
+
+run:
+  name: r10c                      # [cli --exp] Karel's R10C recipe, re-implemented from KAREL_METHODS_SUMMARY.md
+  fold: 0                         # [cli --fold] leave-one-user-out fold 0 = user u1 held out
+  seed: 0                         # [cli --seed] data order + all augmentation randomness
+  init_seed: 100                  # [cli --init_seed] classifier-head init; fold k uses init_seed + k -> 100
+  output_dir: runs/r10c/fold0_s0
+
+selected_model:
+  epoch: 12                       # of 30
+  weights: raw                    # weights at the end of epoch 12 (not the EMA copy)
+  checkpoint: runs/r10c/fold0_s0/best_test.pt
+  parameters: 14953205            # limit 15,000,000 (trainable + frozen)
+
+data:
+  train_csv: data/labeled.csv     # files in data/train/
+  train_users: [u2, u3, u4, u5, u6]   # 8,065 windows
+  val_users: [u1]                     # 1,360 windows (held-out user = validation)
+  window: {steps: 480, rate_hz: 100, raw_columns: 232, dtype: float16}
+  devices: {56: "4 links x 14 subcarriers", 232: "4 links x 58 subcarriers"}   # rest is zero padding
+  classes: {0: jumping, 1: running, 2: seated-breathing, 3: walking, 4: waving}
+
+preprocessing:                    # code/preprocess.py + normalise() in code/train.py
+  links: 4
+  bins_per_link: 16               # each link resampled separately -> 64 columns
+  resample: bilinear, align_corners=True, antialias=True
+  padding: trailing missing steps (valid length detected per window) stay exactly 0
+  norm: dynamic_window            # [cli --norm]
+  norm_steps:
+    - subtract each column's temporal mean over valid steps   # removes static room/device fingerprint
+    - divide by the window's RMS over valid steps x 64 columns (eps 1e-6)
+  lp_fixed_hz: 0                  # [cli --lp_fixed] off
+  model_input:
+    width: 128                    # [cli --width] each link upsampled 16 -> 32 bins (bilinear, align_corners=False)
+    shape: [1, 480, 128]          # channels x time x subcarrier
+
+model:
+  backbone: convnext_nano.in12k_ft_in1k   # [cli --backbone] timm, ImageNet-12k -> 1k pretrained
+  in_chans: 1                     # pretrained RGB stem summed to 1 channel by timm
+  num_classes: 5
+  head_dropout: 0.3               # [cli --drop]
+  drop_path: 0.1                  # [cli --drop_path] stochastic depth
+  memory_format: channels_last
+
+optimisation:
+  optimizer: AdamW
+  betas: [0.9, 0.999]
+  lr_head: 4.0e-4                 # [cli --lr]
+  backbone_lr_mult: 0.25          # [cli --bb_mult] -> backbone lr 1.0e-4
+  weight_decay: 0.05              # [cli --wd]; 0 for norm / bias (1-D) parameters
+  epochs: 30                      # [cli --epochs]
+  batch_size: 64                  # [cli --bs] -> 126 steps per epoch (last partial batch dropped)
+  schedule: linear warm-up then cosine to 0, stepped every batch
+  warmup_epochs: 2.0              # [cli --warmup]
+  grad_clip_norm: 2.0
+  precision: bfloat16 autocast (TF32 allowed)
+  torch_compile: true             # [cli --compile]
+  ema:
+    decay: 0.998                  # [cli --ema]
+    warmup: decay = min(0.998, (1 + step) / (10 + step)), updated every step
+    note: EMA and raw weights are both evaluated every epoch
+
+loss:
+  type: soft-target cross-entropy with class weights
+  label_smoothing: 0.05           # [cli --ls]
+  class_weight: freq^-0.5         # [cli --cw_pow 0.5], normalised so the frequency-weighted mean is 1
+  class_weights_fold0: {jumping: 1.518, running: 1.321, seated: 1.347, walking: 0.661, waving: 1.290}
+  link_consistency:
+    weight: 0.5                   # [cli --lc]
+    halves: "links {0, k} vs the other two, k random in {1, 2, 3} per window"
+    term: mean over both halves of KL(full-input prediction (detached) || half-input prediction)
+
+augmentation:                     # training only, on GPU, in this order; [cli --aug 1.0] scales all probabilities
+  cross_user_blend:               # "xpmix": same activity, another training user
+    p: 0.5                        # [cli --xpmix_p]
+    mix_weight: Uniform(0, 1)     # x = w * x + (1 - w) * partner
+  spectral_lowpass: {p: 0}        # [cli --aug_lp] off
+  spectral_eq: {p: 0}             # [cli --aug_eq] off
+  time_reversal: {p: 0.5}
+  circular_shift_and_stretch: {p: 0.8, rate: "log-uniform [0.8, 1.25]", offset: "uniform [0, 480)", wrap: circular}
+  link_shuffle: {p: 0.5}
+  link_drop: {p: 0.2, links: 1}
+  per_link_subcarrier_flip: {p: 0.3, per: link}
+  per_link_zoom_shift: {p: 0.5, per: link, zoom: "log-uniform [0.8, 1.25]", shift_bins: "uniform [-2, 2]"}
+  smooth_subcarrier_gain: {p: 0.5, knots: 8, sigma: 0.2}
+  gaussian_noise: {p: 0.5, sigma: "uniform [0, 0.1]"}
+  time_masks: {count: 2, p_each: 0.3, max_len_steps: 48}
+  subcarrier_masks: {count: 2, p_each: 0.3, max_len_columns: 8}
+  batch_mix:                      # one per batch with p = 0.5 [cli --mix_p], split evenly
+    mixup: Beta(0.4, 0.4)
+    time_cutmix: Beta(1, 1)       # replaces a time segment of length (1 - lambda) * 480
+
+evaluation:
+  every_epoch: "val macro-F1 x [EMA weights, raw weights]"
+  tta_views: [identity, time_flip, subcarrier_flip, time_and_subcarrier_flip]   # [cli --tta 4]
+  tta_combine: mean of softmax probabilities
+  batch_size: 256 (padded to a fixed size for the compiled graph)
+  metric: macro-F1 (unweighted mean of the 5 per-class F1 scores)
+
+environment:
+  python: 3.14.7
+  torch: 2.15.0+cu132
+  timm: 1.0.32
+  numpy: 2.5.5
+  scikit-learn: 1.10.0
+  pandas: 3.1.2
+  gpu: NVIDIA RTX PRO 6000 Blackwell Workstation Edition (shared with other jobs)

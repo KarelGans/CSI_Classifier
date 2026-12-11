@@ -1,0 +1,33 @@
+fold 0: train 8065  val 1360  test 2619
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+params 14,953,205
+/home/user1/CSI_Classifier/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[pcak8 0 s0] ep  1 loss 1.4888 | VAL F1 0.5518 (raw 0.3921) | TEST F1 0.5164 (raw 0.4280) | test per-class jump 0.638 runn 0.009 seat 0.771 walk 0.761 wavi 0.401 | 28+12s
+[pcak8 0 s0] ep  2 loss 1.2999 | VAL F1 0.6433 (raw 0.6905) | TEST F1 0.5904 (raw 0.5799) | test per-class jump 0.668 runn 0.023 seat 0.869 walk 0.794 wavi 0.598 | 21+5s
+[pcak8 0 s0] ep  3 loss 1.1881 | VAL F1 0.7158 (raw 0.6985) | TEST F1 0.6295 (raw 0.6601) | test per-class jump 0.674 runn 0.196 seat 0.871 walk 0.792 wavi 0.615 | 19+7s
+[pcak8 0 s0] ep  4 loss 1.0485 | VAL F1 0.7486 (raw 0.6723) | TEST F1 0.6611 (raw 0.6030) | test per-class jump 0.697 runn 0.351 seat 0.878 walk 0.755 wavi 0.625 | 20+8s
+[pcak8 0 s0] ep  5 loss 1.0306 | VAL F1 0.7485 (raw 0.6345) | TEST F1 0.6639 (raw 0.5938) | test per-class jump 0.641 runn 0.378 seat 0.867 walk 0.770 wavi 0.663 | 26+9s
+[pcak8 0 s0] ep  6 loss 1.0574 | VAL F1 0.7559 (raw 0.7361) | TEST F1 0.6739 (raw 0.6227) | test per-class jump 0.692 runn 0.376 seat 0.865 walk 0.788 wavi 0.649 | 28+8s
+[pcak8 0 s0] ep  7 loss 1.1079 | VAL F1 0.7324 (raw 0.5776) | TEST F1 0.6615 (raw 0.5807) | test per-class jump 0.644 runn 0.387 seat 0.866 walk 0.780 wavi 0.631 | 23+8s
+[pcak8 0 s0] ep  8 loss 0.9624 | VAL F1 0.7426 (raw 0.6776) | TEST F1 0.6640 (raw 0.6072) | test per-class jump 0.693 runn 0.380 seat 0.862 walk 0.778 wavi 0.607 | 22+8s
+[pcak8 0 s0] ep  9 loss 1.1702 | VAL F1 0.7332 (raw 0.6876) | TEST F1 0.6683 (raw 0.6094) | test per-class jump 0.652 runn 0.391 seat 0.863 walk 0.798 wavi 0.638 | 22+7s
+[pcak8 0 s0] ep 10 loss 1.0144 | VAL F1 0.7188 (raw 0.6805) | TEST F1 0.6754 (raw 0.6379) | test per-class jump 0.682 runn 0.402 seat 0.857 walk 0.796 wavi 0.639 | 23+7s
+[pcak8 0 s0] ep 11 loss 0.9789 | VAL F1 0.7240 (raw 0.6984) | TEST F1 0.6696 (raw 0.6493) | test per-class jump 0.654 runn 0.399 seat 0.854 walk 0.800 wavi 0.641 | 22+7s
+[pcak8 0 s0] ep 12 loss 0.8739 | VAL F1 0.7268 (raw 0.7581) | TEST F1 0.6740 (raw 0.7158) | test per-class jump 0.690 runn 0.409 seat 0.861 walk 0.795 wavi 0.615 | 23+7s
+[pcak8 0 s0] ep 13 loss 1.0789 | VAL F1 0.7284 (raw 0.5716) | TEST F1 0.6853 (raw 0.5688) | test per-class jump 0.718 runn 0.416 seat 0.854 walk 0.816 wavi 0.622 | 23+7s
+[pcak8 0 s0] ep 14 loss 0.8574 | VAL F1 0.7108 (raw 0.7255) | TEST F1 0.6898 (raw 0.6860) | test per-class jump 0.737 runn 0.418 seat 0.863 walk 0.814 wavi 0.616 | 22+8s
+[pcak8 0 s0] ep 15 loss 1.0216 | VAL F1 0.7064 (raw 0.7083) | TEST F1 0.6797 (raw 0.6635) | test per-class jump 0.719 runn 0.401 seat 0.866 walk 0.811 wavi 0.602 | 22+8s
+[pcak8 0 s0] ep 16 loss 0.7686 | VAL F1 0.7143 (raw 0.7439) | TEST F1 0.6791 (raw 0.6910) | test per-class jump 0.716 runn 0.397 seat 0.878 walk 0.818 wavi 0.588 | 22+8s
+[pcak8 0 s0] ep 17 loss 0.9407 | VAL F1 0.7187 (raw 0.6998) | TEST F1 0.6818 (raw 0.6961) | test per-class jump 0.729 runn 0.405 seat 0.873 walk 0.819 wavi 0.582 | 23+7s
+[pcak8 0 s0] ep 18 loss 0.8835 | VAL F1 0.7127 (raw 0.6864) | TEST F1 0.6811 (raw 0.6974) | test per-class jump 0.717 runn 0.397 seat 0.874 walk 0.817 wavi 0.600 | 23+7s
+[pcak8 0 s0] ep 19 loss 0.9426 | VAL F1 0.7129 (raw 0.6737) | TEST F1 0.6808 (raw 0.6327) | test per-class jump 0.715 runn 0.385 seat 0.872 walk 0.823 wavi 0.609 | 23+8s
+[pcak8 0 s0] ep 20 loss 0.7414 | VAL F1 0.7119 (raw 0.6939) | TEST F1 0.6844 (raw 0.6814) | test per-class jump 0.706 runn 0.383 seat 0.883 walk 0.821 wavi 0.629 | 23+7s
+[pcak8 0 s0] ep 21 loss 0.7454 | VAL F1 0.7093 (raw 0.6977) | TEST F1 0.6862 (raw 0.6592) | test per-class jump 0.714 runn 0.384 seat 0.884 walk 0.822 wavi 0.627 | 23+8s
+[pcak8 0 s0] ep 22 loss 1.0811 | VAL F1 0.7049 (raw 0.6787) | TEST F1 0.6843 (raw 0.6824) | test per-class jump 0.710 runn 0.379 seat 0.886 walk 0.822 wavi 0.625 | 22+8s
+[pcak8 0 s0] ep 23 loss 0.9019 | VAL F1 0.6985 (raw 0.6933) | TEST F1 0.6846 (raw 0.6903) | test per-class jump 0.708 runn 0.388 seat 0.886 walk 0.826 wavi 0.614 | 22+8s
+[pcak8 0 s0] ep 24 loss 0.8199 | VAL F1 0.6956 (raw 0.7011) | TEST F1 0.6860 (raw 0.6961) | test per-class jump 0.707 runn 0.389 seat 0.893 walk 0.827 wavi 0.615 | 23+7s
+[pcak8 0 s0] ep 25 loss 0.6036 | VAL F1 0.6963 (raw 0.6985) | TEST F1 0.6873 (raw 0.6766) | test per-class jump 0.705 runn 0.392 seat 0.894 walk 0.830 wavi 0.614 | 22+7s
+[pcak8 0 s0] ep 26 loss 0.7906 | VAL F1 0.6975 (raw 0.7061) | TEST F1 0.6885 (raw 0.6940) | test per-class jump 0.709 runn 0.385 seat 0.903 walk 0.830 wavi 0.616 | 22+7s
+/home/user1/miniconda3/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-1924396-kh0p8lxf'}
+  warnings.warn(

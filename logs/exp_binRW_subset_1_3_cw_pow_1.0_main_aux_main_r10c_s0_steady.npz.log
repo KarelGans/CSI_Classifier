@@ -1,0 +1,25 @@
+fold 0: train 5188  val 1360  test 2619
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+params 14,951,282
+/home/user1/CSI_Classifier/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[binRW 0 s0] ep  1 loss 0.8090 | VAL F1 0.6536 (raw 0.5852) | TEST F1 0.6687 (raw 0.5608) | test per-class jump 0.785 runn 0.293 seat 0.950 walk 0.554 wavi 0.762 | specialist test AUC 0.572 (raw 0.502) | 34+15s
+[binRW 0 s0] ep  2 loss 0.6783 | VAL F1 0.7081 (raw 0.6661) | TEST F1 0.6955 (raw 0.6733) | test per-class jump 0.787 runn 0.361 seat 0.950 walk 0.621 wavi 0.758 | specialist test AUC 0.633 (raw 0.615) | 12+5s
+[binRW 0 s0] ep  3 loss 0.6468 | VAL F1 0.7545 (raw 0.7449) | TEST F1 0.7021 (raw 0.7045) | test per-class jump 0.785 runn 0.333 seat 0.951 walk 0.686 wavi 0.755 | specialist test AUC 0.644 (raw 0.661) | 11+6s
+[binRW 0 s0] ep  4 loss 0.6139 | VAL F1 0.7172 (raw 0.7312) | TEST F1 0.6982 (raw 0.7035) | test per-class jump 0.790 runn 0.352 seat 0.950 walk 0.644 wavi 0.755 | specialist test AUC 0.650 (raw 0.625) | 13+7s
+[binRW 0 s0] ep  5 loss 0.6167 | VAL F1 0.7153 (raw 0.7361) | TEST F1 0.7050 (raw 0.7293) | test per-class jump 0.790 runn 0.360 seat 0.950 walk 0.676 wavi 0.749 | specialist test AUC 0.671 (raw 0.718) | 13+6s
+[binRW 0 s0] ep  6 loss 0.5494 | VAL F1 0.7186 (raw 0.7242) | TEST F1 0.7037 (raw 0.6997) | test per-class jump 0.789 runn 0.367 seat 0.950 walk 0.664 wavi 0.748 | specialist test AUC 0.683 (raw 0.650) | 13+7s
+[binRW 0 s0] ep  7 loss 0.5977 | VAL F1 0.7256 (raw 0.7191) | TEST F1 0.7159 (raw 0.7033) | test per-class jump 0.791 runn 0.383 seat 0.950 walk 0.706 wavi 0.749 | specialist test AUC 0.723 (raw 0.693) | 13+6s
+[binRW 0 s0] ep  8 loss 0.5878 | VAL F1 0.7317 (raw 0.7524) | TEST F1 0.7275 (raw 0.7348) | test per-class jump 0.792 runn 0.402 seat 0.951 walk 0.740 wavi 0.751 | specialist test AUC 0.741 (raw 0.765) | 13+7s
+[binRW 0 s0] ep  9 loss 0.5649 | VAL F1 0.7237 (raw 0.6901) | TEST F1 0.7268 (raw 0.7188) | test per-class jump 0.791 runn 0.409 seat 0.950 walk 0.739 wavi 0.745 | specialist test AUC 0.757 (raw 0.752) | 13+7s
+[binRW 0 s0] ep 10 loss 0.5784 | VAL F1 0.7277 (raw 0.7360) | TEST F1 0.7335 (raw 0.7360) | test per-class jump 0.791 runn 0.411 seat 0.950 walk 0.771 wavi 0.745 | specialist test AUC 0.759 (raw 0.772) | 13+7s
+[binRW 0 s0] ep 11 loss 0.5278 | VAL F1 0.7358 (raw 0.7383) | TEST F1 0.7365 (raw 0.7420) | test per-class jump 0.788 runn 0.421 seat 0.951 walk 0.777 wavi 0.744 | specialist test AUC 0.774 (raw 0.792) | 13+6s
+[binRW 0 s0] ep 12 loss 0.4993 | VAL F1 0.7394 (raw 0.6758) | TEST F1 0.7391 (raw 0.6888) | test per-class jump 0.789 runn 0.428 seat 0.950 walk 0.784 wavi 0.744 | specialist test AUC 0.784 (raw 0.806) | 12+7s
+[binRW 0 s0] ep 13 loss 0.5195 | VAL F1 0.7474 (raw 0.7361) | TEST F1 0.7461 (raw 0.7429) | test per-class jump 0.791 runn 0.438 seat 0.950 walk 0.807 wavi 0.744 | specialist test AUC 0.800 (raw 0.820) | 13+7s
+[binRW 0 s0] ep 14 loss 0.5577 | VAL F1 0.7549 (raw 0.7226) | TEST F1 0.7488 (raw 0.7513) | test per-class jump 0.789 runn 0.441 seat 0.950 walk 0.817 wavi 0.746 | specialist test AUC 0.802 (raw 0.805) | 12+6s
+[binRW 0 s0] ep 15 loss 0.4605 | VAL F1 0.7516 (raw 0.7334) | TEST F1 0.7526 (raw 0.7409) | test per-class jump 0.791 runn 0.450 seat 0.950 walk 0.825 wavi 0.747 | specialist test AUC 0.809 (raw 0.805) | 12+7s
+[binRW 0 s0] ep 16 loss 0.5025 | VAL F1 0.7556 (raw 0.7429) | TEST F1 0.7480 (raw 0.7405) | test per-class jump 0.791 runn 0.428 seat 0.951 walk 0.823 wavi 0.747 | specialist test AUC 0.804 (raw 0.780) | 13+7s
+[binRW 0 s0] ep 17 loss 0.5264 | VAL F1 0.7619 (raw 0.7589) | TEST F1 0.7480 (raw 0.7571) | test per-class jump 0.791 runn 0.428 seat 0.951 walk 0.822 wavi 0.747 | specialist test AUC 0.801 (raw 0.817) | 13+4s
+[binRW 0 s0] ep 18 loss 0.4787 | VAL F1 0.7623 (raw 0.7791) | TEST F1 0.7510 (raw 0.7545) | test per-class jump 0.794 runn 0.433 seat 0.951 walk 0.830 wavi 0.747 | specialist test AUC 0.806 (raw 0.808) | 9+5s
+/home/user1/miniconda3/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/loky-2446221-e1rcwlni'}
+  warnings.warn(

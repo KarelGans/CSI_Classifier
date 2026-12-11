@@ -1,0 +1,11 @@
+12-11 03:23:34 START (free 33340 MiB, running 1) --exp dsub --norm dynamic_sub
+12-11 03:25:19 START (free 22925 MiB, running 2) --exp kd3 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.5
+12-11 03:35:50 END(0) --exp dsub --norm dynamic_sub
+12-11 03:35:50 START (free 18801 MiB, running 2) --exp binRW --subset 1,3 --cw_pow 1.0 --main aux/main_r10c_s0_steady.npz
+12-11 03:42:06 END(0) --exp kd3 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.5
+12-11 03:42:06 START (free 23039 MiB, running 2) --exp kd3w8 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8
+12-11 03:42:21 END(-15) --exp binRW --subset 1,3 --cw_pow 1.0 --main aux/main_r10c_s0_steady.npz
+12-11 03:43:51 START (free 21125 MiB, running 2) --exp kd3 --fold full --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.5
+12-11 03:58:08 END(0) --exp kd3w8 --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.8
+12-11 03:58:08 START (free 21229 MiB, running 2) --exp kd4g2 --kd runs/kd3/fold0_s0/last_ema.pt,runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt --kd_w 0.7
+12-11 04:34:34 START (free 35612 MiB, running 1) --exp kd5 --fold full --kd runs/nostretch/fold0_s0/last_ema.pt,runs/d_u2_56/fold0_s0/last_ema.pt,runs/resid/fold0_s0/last_ema.pt,runs/r10c/fold1_s0/last_ema.pt,runs/r10c/fold0_s0/last_ema.pt --kd_w 0.5

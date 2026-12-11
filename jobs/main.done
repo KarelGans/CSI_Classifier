@@ -1,0 +1,11 @@
+17:26:46 END(0) --exp r10c --fold 0
+17:45:29 END(0) --exp lp10 --fold 0 --lp_fixed 10
+18:02:11 END(0) --exp auglp --fold 0 --aug_lp 0.5 --aug_eq 0.3
+18:18:18 END(0) --exp cw1 --fold 0 --cw_pow 1.0
+18:36:10 END(0) --exp r10c --fold full
+18:56:28 END(0) --exp r10c --fold 0 --seed 1
+19:20:37 END(0) --exp nostretch --fold 0 --stretch 1.0
+19:45:38 END(0) --exp preemph --fold 0 --preemph 0.7
+19:58:58 END(0) --exp os_u2 --fold 0 --oversample u2:3
+20:07:38 END(0) --exp noise05 --fold 0 --noise_max 0.5
+20:15:58 END(0) --exp dann --fold 0 --dann 0.3 --bb_mult 1.0

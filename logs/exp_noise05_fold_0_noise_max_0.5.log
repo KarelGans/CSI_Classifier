@@ -1,0 +1,36 @@
+fold 0: train 8065  val 1360  test 2619
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+params 14,953,205
+/home/user1/CSI_Classifier/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+[noise05 0 s0] ep  1 loss 1.4899 | VAL F1 0.5517 (raw 0.4452) | TEST F1 0.5410 (raw 0.5013) | test per-class jump 0.622 runn 0.014 seat 0.902 walk 0.787 wavi 0.380 | 27+9s
+[noise05 0 s0] ep  2 loss 1.2581 | VAL F1 0.7075 (raw 0.7355) | TEST F1 0.6339 (raw 0.6344) | test per-class jump 0.679 runn 0.086 seat 0.953 walk 0.803 wavi 0.648 | 17+6s
+[noise05 0 s0] ep  3 loss 1.2058 | VAL F1 0.7019 (raw 0.7067) | TEST F1 0.6432 (raw 0.6051) | test per-class jump 0.698 runn 0.056 seat 0.959 walk 0.810 wavi 0.693 | 14+6s
+[noise05 0 s0] ep  4 loss 1.0752 | VAL F1 0.8025 (raw 0.7514) | TEST F1 0.7175 (raw 0.6622) | test per-class jump 0.740 runn 0.297 seat 0.968 walk 0.825 wavi 0.757 | 15+6s
+[noise05 0 s0] ep  5 loss 1.0343 | VAL F1 0.7986 (raw 0.7479) | TEST F1 0.7132 (raw 0.6892) | test per-class jump 0.688 runn 0.306 seat 0.967 walk 0.835 wavi 0.770 | 13+5s
+[noise05 0 s0] ep  6 loss 1.0779 | VAL F1 0.8047 (raw 0.7694) | TEST F1 0.6960 (raw 0.6561) | test per-class jump 0.696 runn 0.271 seat 0.970 walk 0.821 wavi 0.723 | 12+4s
+[noise05 0 s0] ep  7 loss 1.0616 | VAL F1 0.8007 (raw 0.6473) | TEST F1 0.7079 (raw 0.6380) | test per-class jump 0.680 runn 0.322 seat 0.960 walk 0.830 wavi 0.747 | 12+4s
+[noise05 0 s0] ep  8 loss 0.9593 | VAL F1 0.7948 (raw 0.7223) | TEST F1 0.7165 (raw 0.6304) | test per-class jump 0.699 runn 0.348 seat 0.957 walk 0.829 wavi 0.750 | 13+4s
+[noise05 0 s0] ep  9 loss 1.1916 | VAL F1 0.7980 (raw 0.7567) | TEST F1 0.7190 (raw 0.6132) | test per-class jump 0.696 runn 0.362 seat 0.955 walk 0.842 wavi 0.740 | 14+4s
+[noise05 0 s0] ep 10 loss 1.0035 | VAL F1 0.8024 (raw 0.7315) | TEST F1 0.7149 (raw 0.6971) | test per-class jump 0.702 runn 0.380 seat 0.952 walk 0.839 wavi 0.701 | 9+3s
+[noise05 0 s0] ep 11 loss 0.9005 | VAL F1 0.8060 (raw 0.7495) | TEST F1 0.7101 (raw 0.6443) | test per-class jump 0.688 runn 0.356 seat 0.946 walk 0.841 wavi 0.720 | 8+3s
+[noise05 0 s0] ep 12 loss 0.8545 | VAL F1 0.8047 (raw 0.8104) | TEST F1 0.7278 (raw 0.7787) | test per-class jump 0.743 runn 0.397 seat 0.941 walk 0.843 wavi 0.716 | 10+5s
+[noise05 0 s0] ep 13 loss 1.0593 | VAL F1 0.8088 (raw 0.6542) | TEST F1 0.7323 (raw 0.6338) | test per-class jump 0.755 runn 0.392 seat 0.947 walk 0.859 wavi 0.708 | 13+4s
+[noise05 0 s0] ep 14 loss 0.8630 | VAL F1 0.8128 (raw 0.8350) | TEST F1 0.7360 (raw 0.7444) | test per-class jump 0.762 runn 0.404 seat 0.944 walk 0.861 wavi 0.709 | 13+4s
+[noise05 0 s0] ep 15 loss 1.0186 | VAL F1 0.8141 (raw 0.8058) | TEST F1 0.7408 (raw 0.7514) | test per-class jump 0.776 runn 0.411 seat 0.947 walk 0.860 wavi 0.710 | 11+5s
+[noise05 0 s0] ep 16 loss 0.7377 | VAL F1 0.8071 (raw 0.7903) | TEST F1 0.7446 (raw 0.7286) | test per-class jump 0.767 runn 0.429 seat 0.950 walk 0.867 wavi 0.710 | 13+4s
+[noise05 0 s0] ep 17 loss 0.9279 | VAL F1 0.8022 (raw 0.7398) | TEST F1 0.7355 (raw 0.7042) | test per-class jump 0.764 runn 0.409 seat 0.947 walk 0.864 wavi 0.694 | 13+5s
+[noise05 0 s0] ep 18 loss 0.8610 | VAL F1 0.7997 (raw 0.7803) | TEST F1 0.7384 (raw 0.7260) | test per-class jump 0.752 runn 0.412 seat 0.956 walk 0.866 wavi 0.706 | 14+4s
+[noise05 0 s0] ep 19 loss 0.8997 | VAL F1 0.8048 (raw 0.7421) | TEST F1 0.7290 (raw 0.6959) | test per-class jump 0.737 runn 0.399 seat 0.953 walk 0.865 wavi 0.691 | 14+4s
+[noise05 0 s0] ep 20 loss 0.7377 | VAL F1 0.8121 (raw 0.7995) | TEST F1 0.7323 (raw 0.7161) | test per-class jump 0.751 runn 0.390 seat 0.958 walk 0.866 wavi 0.697 | 8+3s
+[noise05 0 s0] ep 21 loss 0.7447 | VAL F1 0.8145 (raw 0.8091) | TEST F1 0.7354 (raw 0.7184) | test per-class jump 0.756 runn 0.391 seat 0.958 walk 0.867 wavi 0.706 | 9+3s
+[noise05 0 s0] ep 22 loss 1.0906 | VAL F1 0.8123 (raw 0.7984) | TEST F1 0.7353 (raw 0.7259) | test per-class jump 0.754 runn 0.388 seat 0.958 walk 0.863 wavi 0.714 | 9+3s
+[noise05 0 s0] ep 23 loss 0.8266 | VAL F1 0.8091 (raw 0.7920) | TEST F1 0.7383 (raw 0.7294) | test per-class jump 0.756 runn 0.400 seat 0.958 walk 0.865 wavi 0.712 | 9+3s
+[noise05 0 s0] ep 24 loss 0.7949 | VAL F1 0.8115 (raw 0.8270) | TEST F1 0.7357 (raw 0.7329) | test per-class jump 0.765 runn 0.391 seat 0.960 walk 0.863 wavi 0.699 | 12+4s
+[noise05 0 s0] ep 25 loss 0.5975 | VAL F1 0.8164 (raw 0.8107) | TEST F1 0.7381 (raw 0.7282) | test per-class jump 0.765 runn 0.399 seat 0.960 walk 0.865 wavi 0.700 | 13+5s
+[noise05 0 s0] ep 26 loss 0.7838 | VAL F1 0.8188 (raw 0.8305) | TEST F1 0.7376 (raw 0.7480) | test per-class jump 0.762 runn 0.399 seat 0.959 walk 0.868 wavi 0.700 | 14+4s
+[noise05 0 s0] ep 27 loss 0.7319 | VAL F1 0.8163 (raw 0.8036) | TEST F1 0.7352 (raw 0.7219) | test per-class jump 0.761 runn 0.390 seat 0.959 walk 0.868 wavi 0.698 | 13+5s
+[noise05 0 s0] ep 28 loss 0.6915 | VAL F1 0.8108 (raw 0.8003) | TEST F1 0.7330 (raw 0.7261) | test per-class jump 0.765 runn 0.382 seat 0.956 walk 0.869 wavi 0.692 | 13+4s
+[noise05 0 s0] ep 29 loss 0.6009 | VAL F1 0.8117 (raw 0.8069) | TEST F1 0.7340 (raw 0.7278) | test per-class jump 0.766 runn 0.381 seat 0.958 walk 0.872 wavi 0.693 | 9+5s
+[noise05 0 s0] ep 30 loss 0.7397 | VAL F1 0.8114 (raw 0.8056) | TEST F1 0.7334 (raw 0.7279) | test per-class jump 0.768 runn 0.379 seat 0.958 walk 0.871 wavi 0.691 | 14+5s
+DONE {"best_test_f1": 0.7786678801466895, "best_epoch": 12, "best_weights": "raw", "last_test_f1_ema": 0.7333993094307887, "last_val_f1_ema": 0.8114008943091282, "params": 14953205, "peak_mem_gb": 10.54}
